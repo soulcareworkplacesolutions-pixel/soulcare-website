@@ -25,22 +25,25 @@ a{color:inherit}
 nav{background:#fff;border-bottom:1px solid var(--divider);position:sticky;top:0;z-index:10}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;color:var(--teal)}
-nav .brand img{height:36px;width:auto}
+nav .brand img{height:56px;width:auto}
 nav ul{display:flex;gap:24px;list-style:none;align-items:center}
 nav ul a{text-decoration:none;font-size:15px;color:var(--teal-dark)}
 nav ul a.cta{background:var(--coral);color:#fff;padding:9px 18px;border-radius:999px;font-weight:500}
 .section-label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);font-weight:700;margin-bottom:12px}
 .section-title{font-family:'DM Serif Display',serif;font-size:clamp(30px,4vw,42px);line-height:1.15;color:var(--teal-dark);margin-bottom:16px}
 section{padding:80px 0}
-.hero{background:var(--teal);color:#fff;padding:96px 0 88px}
+.hero{background:#fff;color:var(--teal-dark);padding:96px 0 88px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:#FFE8D6;top:-260px;right:-180px}
+.hero:after{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:#DDF3F1;bottom:-320px;left:-200px}
+.hero .grid{position:relative;z-index:1}
 .hero .grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
-.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(38px,5.5vw,60px);line-height:1.08;margin-bottom:20px}
-.hero h1 em{color:var(--gold);font-style:normal}
-.hero p.lead{font-size:18px;color:var(--teal-light);max-width:560px;margin-bottom:28px}
-.hero .section-label{color:var(--coral-light)}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(38px,5.5vw,60px);line-height:1.08;margin-bottom:20px;color:var(--teal)}
+.hero h1 em{color:var(--coral);font-style:normal}
+.hero p.lead{font-size:18px;color:#374151;max-width:560px;margin-bottom:28px}
+.hero .section-label{color:var(--coral)}
 .btn-primary{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:500}
 .btn-secondary{display:inline-block;border:1px solid #fff;color:#fff;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:500;margin-left:10px}
-.price-card{background:#fff;color:var(--text);border-radius:18px;padding:32px;box-shadow:0 20px 40px rgba(0,0,0,.18)}
+.price-card{background:#fff;color:var(--text);border-radius:18px;padding:32px;box-shadow:0 20px 40px rgba(15,76,92,.16);border:1px solid var(--divider)}
 .price-card .tag{display:inline-block;background:var(--coral-light);color:var(--coral);font-weight:700;font-size:12px;letter-spacing:.1em;padding:5px 12px;border-radius:999px;margin-bottom:14px}
 .price-card h3{font-family:'DM Serif Display',serif;font-size:28px;color:var(--teal-dark);font-weight:400}
 .price-card .price{font-size:40px;font-weight:700;color:var(--teal);margin:12px 0 2px}
@@ -53,7 +56,7 @@ section{padding:80px 0}
 .step .num{font-family:'DM Serif Display',serif;font-size:34px;color:var(--coral);line-height:1}
 .step h3{font-size:18px;color:var(--teal-dark);margin:10px 0 8px}
 .step p{color:var(--muted);font-size:15px}
-.pillars{background:var(--teal-light)}
+.pillars{background:#F2FAF9}
 .pillar-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px}
 .pillar{background:#fff;border-radius:14px;padding:24px;border-top:4px solid var(--teal)}
 .pillar .no{font-size:12px;letter-spacing:.12em;color:var(--coral);font-weight:700}
@@ -75,13 +78,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer a{text-decoration:none}
 @media (max-width:900px){.hero .grid,.two{grid-template-columns:1fr}.steps,.pillar-grid{grid-template-columns:1fr 1fr}nav ul li:not(:last-child){display:none}}
 @media (max-width:560px){.steps,.pillar-grid{grid-template-columns:1fr}.btn-secondary{margin:12px 0 0}}
+.hero .btn-secondary{border-color:var(--teal);color:var(--teal)}
 </style>
 </head>
 <body>
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="/"><img src="/logo.png" alt="SoulCare Workplace Solutions"><span>SoulCare™</span></a>
+    <a class="brand" href="/"><img src="/logo.png" alt="SoulCare Workplace Solutions"></a>
     <ul>
       <li><a href="/#about">About</a></li>
       <li><a href="/#wpi">WPI</a></li>
