@@ -182,6 +182,14 @@
     .team { background: var(--bg); }
     .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 3rem; }
     .nav-links a.nav-event { color: var(--coral); font-weight: 600; }
+    .nav-drop { position: relative; }
+    .nav-drop > a { color: var(--coral) !important; font-weight: 600 !important; }
+    .nav-drop-menu { display: none; position: absolute; top: 100%; left: -1rem; padding-top: 0.8rem; min-width: 210px; }
+    .nav-drop-menu .inner { background: var(--white, #fff); border: 1px solid var(--divider); border-radius: 10px; box-shadow: 0 12px 28px rgba(15,76,92,0.10); padding: 0.5rem; }
+    .nav-drop-menu a { display: block; padding: 0.55rem 0.8rem; border-radius: 6px; color: var(--teal) !important; font-weight: 500; }
+    .nav-drop-menu a:hover { background: var(--teal-light); }
+    .nav-drop:hover .nav-drop-menu, .nav-drop:focus-within .nav-drop-menu { display: block; }
+    @media (max-width: 900px) { .nav-drop-menu { display: block; position: static; padding-top: 0.4rem; min-width: 0; } .nav-drop-menu .inner { border: none; box-shadow: none; padding: 0 0 0 0.8rem; background: transparent; } .nav-drop-menu a { padding: 0.35rem 0; } }
     .event-strip { background: var(--teal); padding: 2.2rem 1rem; }
     .event-strip-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
     .event-strip-label { color: var(--gold); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 0.4rem; }
@@ -346,6 +354,13 @@
       <a href="#about">About</a>
       <a href="#wpi">WPI</a>
       <a href="#pricing">Programmes</a>
+      <div class="nav-drop">
+        <a href="#signature">Signature Programmes</a>
+        <div class="nav-drop-menu"><div class="inner">
+          <a href="/tarundeep-kaur">By Tarundeep Kaur</a>
+          <a href="/nisha-agarwal">By Nisha Agarwal</a>
+        </div></div>
+      </div>
       <a href="/executive-reset" class="nav-event">Executive Reset</a>
       <a href="/blog">Blog</a>
       <a href="#contact" class="nav-cta">Book a Call</a>
@@ -774,7 +789,7 @@
           <li>Three runs: Rs. 70,000</li>
         </ul>
       </div>
-      <div class="price-card">
+      <div class="price-card" id="signature" style="scroll-margin-top:110px">
         <h3 class="serif">Signature Programmes</h3>
         <div class="price-desc">90-minute workshops · Managers and teams</div>
         <div class="price-amount"><span>Rs. 20,000</span></div>
