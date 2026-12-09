@@ -210,7 +210,9 @@
     @media (max-width: 600px) { .specialist-card { padding:1.5rem; } .specialist-photo { width:120px; height:120px; } }
 
     .pricing { background: var(--white); }
-    .pricing-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 3rem; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.2rem; margin-top: 3rem; }
+    @media (min-width: 1101px) { .pricing-grid .price-card { padding: 2.3rem 1.4rem; } }
+    .price-card .price-features li a { color: var(--teal); font-weight: 600; text-decoration: underline; }
     .price-card { background: var(--bg); border-radius: 12px; padding: 2.5rem 2rem; border: 1px solid var(--divider); transition: transform 0.3s, box-shadow 0.3s; position: relative; }
     .price-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(15,76,92,0.08); }
     .price-card.featured { background: var(--teal); color: var(--white); border: none; transform: scale(1.03); }
@@ -773,6 +775,18 @@
         </ul>
       </div>
       <div class="price-card">
+        <h3 class="serif">Signature Programmes</h3>
+        <div class="price-desc">90-minute workshops · Managers and teams</div>
+        <div class="price-amount"><span>Rs. 20,000</span></div>
+        <div class="price-note">per session · up to 30 participants</div>
+        <ul class="price-features">
+          <li>Resilience, stress and leadership presence</li>
+          <li>Online or on site</li>
+          <li>Any three sessions: Rs. 55,000</li>
+          <li>By <a href="/tarundeep-kaur">Tarundeep Kaur</a> and <a href="/nisha-agarwal">Nisha Agarwal</a></li>
+        </ul>
+      </div>
+      <div class="price-card">
         <h3 class="serif">1-Day Wellness Event</h3>
         <div class="price-desc">4 hours · All 4 pillars sampled</div>
         <div class="price-amount">From <span>Rs. 450</span></div>
@@ -810,7 +824,7 @@
         </ul>
       </div>
     </div>
-    <div class="pricing-note">For managers and leaders: <a href="/tarundeep-kaur" style="color:var(--teal); font-weight:600;">Signature Programmes by Tarundeep Kaur</a>, Rs. 20,000 per session. All prices exclude GST. Final pricing depends on team size and programme scope.</div>
+    <div class="pricing-note">All prices exclude GST. Final pricing depends on team size and programme scope.</div>
   </div>
 </section>
 
